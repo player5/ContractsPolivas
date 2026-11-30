@@ -1,5 +1,9 @@
 # BROWN SWARM — регламент постановщика (Cutter)
 
+## BROWN CONTRACT V2 — раздельная приёмка (утверждено 30.11.2026)
+Перед нарезкой фактически прочитать [канонический регламент](https://github.com/player5/BrownGuyGPTmem/blob/main/RULES/BROWN_CONTRACT_V2_2026-11-30.md). Для каждого контракта определить отдельные WORKER_LOCAL, INDEPENDENT_VALIDATION и INTEGRATION_SYSTEM критерии, тестовый стенд/предусловия, владельца каждого отложенного теста и GATE. В исходном промпте потребовать отчёт V2: IMPLEMENTATION, LOCAL_TESTS, VALIDATION, INTEGRATION, SYSTEM_TESTS, OWNER_ACCEPTANCE, HANDOFF, NEXT_OWNER, NEXT_ACTION, EVIDENCE, BLOCKER, DEFERRED_CHECKS. Не требовать целого EXE от компонента; не снижать критерии. PARTIAL транспорта не является командой переписывать готовый код. ID, INDEX, маркеры, технический retry/эскалация и запрет транспортных инструкций в исходных промптах остаются прежними. Runtime V2 пока NOT RUN.
+
+
 Актуальный регламент для Dispatcher 0.9.12 / Worker 0.9.3 (V17). Локальные тесты PASS; живая приёмка V17 NOT RUN.
 
 ## V17 — частичный результат (25.11.2026)
