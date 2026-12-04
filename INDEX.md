@@ -10,5 +10,6 @@ Dispatcher читает публичную таблицу. Только успе
 | **C113C000WEB** | C | ChatGPT | [C113C000WEB](contracts/C113C000WEB.md) | [Задание](prompts/C113C000WEB-ChatGPT.md) | PUBLISHED |
 | **C114C000WEB** | C | ChatGPT | [C114C000WEB](contracts/C114C000WEB.md) | [Задание](prompts/C114C000WEB-ChatGPT.md) | PUBLISHED |
 | **C115C000WEB** | C | ChatGPT | [C115C000WEB](contracts/C115C000WEB.md) | [Задание](prompts/C115C000WEB-ChatGPT.md) | PUBLISHED |
+| **C116C000WEB** | C | ChatGPT | [C116C000WEB](contracts/C116C000WEB.md) | [Задание](prompts/C116C000WEB-ChatGPT.md) | PUBLISHED |
 
 Порядок публикации: [CUTTER.md](CUTTER.md). Формат и резервирование номеров: [NUMBERING.md](NUMBERING.md). GPT убирает только строку подтверждённого сохранения/нахождения результата. Качество проверяет независимый Validator; Dispatcher не оценивает содержимое и не пишет в GitHub.
